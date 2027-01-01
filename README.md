@@ -86,11 +86,6 @@ as described in [AGENTS.md](AGENTS.md).
 
 ## License
 
-No open-source license has been selected for this repository. All rights are
-reserved. The absence of a license file is deliberate; availability of the
-source does not grant permission to use, copy, modify, or distribute it.
-
-## License
-
 Copyright (C) 2026 Ojasw Upadhyay. Licensed under the
-[GNU General Public License v3.0](./LICENSE).
+[GNU General Public License v3.0](./LICENSE). This also covers earlier
+revisions of this repository, whose README said that no license was selected.
