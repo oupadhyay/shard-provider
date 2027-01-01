@@ -1,5 +1,9 @@
 # shard-provider
 
+> **Status: concluded.** This crate was split out of
+> [Shard](https://github.com/oupadhyay/shard-v2), whose active development ended
+> in October 2026. It gets no more features, dependency updates or security fixes.
+
 `shard-provider` is Shard's host-free provider transport boundary. It contains
 Gemini Files, embedding, and streaming chat wire contracts and HTTP behavior,
 plus reusable low-level OpenAI-compatible vision request helpers.
